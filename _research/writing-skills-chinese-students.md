@@ -1,10 +1,10 @@
 ---
-title: "Enhancing Writing Skills for Chinese Students in Grades 7–9"
+title: "Formulaic Writing and the Development of Student Voice in Chinese EFL Classrooms"
 theme: "05"
 order: 2
-tags: ["Learning Design", "Language Education", "Educational Technology"]
-description: "Develops an applied model for writing instruction through authentic tasks, feedback, learner engagement, and technology-supported learning."
-authors: ["Yuning Li", "Jiadi He", "Ningxi Deng"]
-credit: "Co-authored project"
+tags: ["EFL Writing", "Learning Design", "Student Voice"]
+description: "Develops a research-informed instructional sequence and evaluation plan for helping Chinese EFL students make purposeful choices in writing and revision."
+authors: ["Ningxi Deng", "Jiadi He", "Yuning Li"]
+credit: "Co-authored instructional design"
 pdf: "/papers/writing-skills-chinese-students.pdf"
 ---

@@ -1,8 +1,8 @@
 ---
-title: "Data Collection and Accountability"
+title: "The Politics of Educational Measurement"
 theme: "02"
 order: 1
-tags: ["Data", "Measurement", "Institutional Accountability"]
-description: "Examines the role of data in institutional accountability, with particular attention to the limitations and unintended consequences of measurement-driven evaluation."
+tags: ["Educational Measurement", "Accountability", "Public Systems"]
+description: "Examines how testing and performance indicators shape school accountability, administrative incentives, and the interpretation of educational quality."
 pdf: "/papers/data-collection-accountability.pdf"
 ---

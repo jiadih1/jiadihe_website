@@ -1,8 +1,9 @@
 ---
-title: "Political Institutions and Economic Outcomes: A Quantitative Analysis of US States"
+title: "Partisanship and Economic Performance Across U.S. States"
 theme: "01"
 order: 3
-tags: ["Political Data", "Institutions", "Economic Development"]
-description: "Uses US state-level data to examine relationships between political institutions and economic outcomes through quantitative analysis."
+tags: ["Partisanship", "State Politics", "Research Design"]
+description: "Reviews the relationship between party control and state economic outcomes, developing a research design that addresses institutions, policy choices, and causal identification."
+credit: "Research design and literature review"
 pdf: "/papers/political-institutions-economic-outcomes.pdf"
 ---

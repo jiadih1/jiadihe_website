@@ -1,8 +1,8 @@
 ---
-title: "The Construction of Ethnicity, Race, and Nation"
+title: "Ethnicity, Race, and the Politics of Collective Identity"
 theme: "02"
 order: 3
-tags: ["Identity", "Political Action", "Social Construction"]
-description: "Examines how socially and politically constructed categories become powerful sources of identity, collective action, and political organization."
+tags: ["Collective Identity", "Political Mobilization", "Social Classification"]
+description: "Examines how social categories acquire political force through state classification, institutional recognition, and collective mobilization."
 pdf: "/papers/construction-ethnicity-race-nation.pdf"
 ---
