@@ -3,7 +3,8 @@ title: Jiadi He
 description: >-
   My focus is on the intersection of education, policy, and business, with an emphasis on institutional connections, industry perspectives, and opportunities across sectors.
 email: jiadih1@gmail.com
-# GitHub Pages sets url/baseurl.
+url: "https://jiadihe.github.io"
+baseurl: ""
 collections:
   research:
     output: true
