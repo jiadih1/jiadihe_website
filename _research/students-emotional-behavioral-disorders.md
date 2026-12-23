@@ -1,10 +1,10 @@
 ---
-title: "Addressing the Unique Academic Challenges of K–12 Students with Emotional and Behavioral Disorders"
+title: "Specialized Support for Students with Emotional and Behavioral Disabilities"
 theme: "03"
 order: 3
-tags: ["Education Policy", "Disability", "Implementation"]
-description: "Develops policy responses for supporting students with emotional and behavioral disorders through considerations of cost, effectiveness, feasibility, staffing, and implementation."
-authors: ["Zonghan Dai", "Lavinia Wang", "Jiadi He", "Harry Zhang"]
-credit: "Co-authored research"
+tags: ["Special Education", "Workforce Capacity", "Policy Implementation"]
+description: "Proposes a needs-weighted workforce initiative to strengthen specialized educator preparation, retention, and implementation of legally required student supports."
+authors: ["Zonghan Dai", "Jiadi He", "Lavinia Wang", "Harry Zhang"]
+credit: "Co-authored policy analysis"
 pdf: "/papers/students-emotional-behavioral-disorders.pdf"
 ---

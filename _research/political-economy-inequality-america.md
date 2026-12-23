@@ -1,8 +1,8 @@
 ---
-title: "Political Economic Analysis on Inequality in America"
+title: "Political Power and the Persistence of American Inequality"
 theme: "01"
 order: 4
-tags: ["Political Economy", "Power", "Inequality"]
-description: "Examines the relationship between political and economic power, polarization, and inequality in shaping public policy and distribution."
+tags: ["Political Economy", "Inequality", "Institutional Power"]
+description: "Analyzes how political institutions, organized economic interests, and fiscal policy influence the distribution of income and the persistence of inequality in the United States."
 pdf: "/papers/political-economy-inequality-america.pdf"
 ---

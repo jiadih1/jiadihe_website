@@ -1,8 +1,8 @@
 ---
-title: "Rethinking the Gaokao: Charting a New Course for Education in China"
+title: "Merit, Trust, and the Institutional Logic of the Gaokao"
 theme: "03"
 order: 1
-tags: ["Assessment", "Education Policy", "Opportunity"]
-description: "Examines how national assessment systems shape educational priorities, student opportunity, and definitions of ability."
+tags: ["Gaokao", "Meritocracy", "Institutional Trust"]
+description: "Explores the Gaokao’s institutional legitimacy through shared selection rules, public trust, and the relationship between examination fairness and unequal educational opportunity."
 pdf: "/papers/rethinking-the-gaokao.pdf"
 ---
