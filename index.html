@@ -6,11 +6,16 @@ slug_class: about
 :root{--jh-ink:#302c29;--jh-muted:#756b62;--jh-line:#d9d0c3;--jh-accent:#927352;--jh-wash:#f5efe5}
 .jh-cover,.jh-about{color:var(--jh-ink)}
 .jh-cover{min-height:calc(100svh - 82px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(36px,8vw,112px);align-items:center;padding-top:56px;padding-bottom:76px;position:relative;box-sizing:border-box}
-.jh-cover-copy{max-width:620px;order:0}
+.jh-cover-copy{max-width:640px;order:0}
+.jh-cover::before{content:"";position:absolute;z-index:-1;inset:0 -10px;background:radial-gradient(ellipse at 76% 48%,#f1e6d6 0%,rgba(253,251,247,0) 62%);opacity:.48;pointer-events:none}
+.jh-cover{isolation:isolate}
+.jh-lead em{font-weight:400;color:#80664c}
+.jh-scroll{display:inline-flex;align-items:center;justify-content:center;width:32px;height:38px;margin-top:26px;color:#927352;text-decoration:none;font-size:24px;border-bottom:1px solid #cdbda8}
+.jh-scroll:hover{color:#302c29}
 .jh-cover-photo{display:block;width:100%;max-width:270px;margin:0;justify-self:center;order:1}
 .jh-cover-photo img{display:block;width:100%;height:auto;object-fit:contain}
 .jh-cover-copy h1{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(50px,6vw,82px);line-height:1;letter-spacing:-.035em;margin:0 0 32px}
-.jh-lead{font-family:Newsreader,Georgia,serif;font-size:clamp(28px,3.5vw,43px);font-weight:400;line-height:1.16;letter-spacing:-.018em;margin:0 0 20px;max-width:560px;color:#5d4736}
+.jh-lead{font-family:Newsreader,Georgia,serif;font-size:clamp(30px,3.85vw,49px);font-weight:400;line-height:1.16;letter-spacing:-.018em;margin:0 0 20px;max-width:630px;color:#5d4736}
 .jh-secondary{font-size:16px;line-height:1.7;max-width:480px;margin:0;color:var(--jh-muted)}
 .jh-cover-links{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:34px;font-size:13px}
 .jh-cover-links a,.jh-more{color:#765b43;text-decoration:none;border-bottom:1px solid #bcaa96;padding-bottom:4px}
@@ -41,7 +46,8 @@ slug_class: about
 .jh-cover-photo{max-width:156px;justify-self:start;order:0}
 .jh-cover-copy{order:1}
 .jh-cover-copy h1{font-size:48px;margin-bottom:18px}
-.jh-lead{font-size:30px;margin-bottom:12px}
+.jh-lead{font-size:32px;margin-bottom:12px}
+.jh-scroll{margin-top:12px}
 .jh-secondary{font-size:15px}
 .jh-cover-links{margin-top:24px;gap:12px 18px}
 .jh-editorial{grid-template-columns:1fr;gap:18px}
@@ -56,9 +62,8 @@ slug_class: about
 <section class="wrap jh-cover" aria-labelledby="cover-name">
   <div class="jh-cover-copy">
     <h1 id="cover-name">Jiadi He</h1>
-    <p class="jh-lead">Institutions, markets, and the architecture of opportunity.</p>
-    <p class="jh-secondary">Education, policy and business, with an interest in enterprise, technology, capital and strategic partnerships across sectors.</p>
-    <div class="jh-cover-links"><a href="#about">About</a><a href="{{ '/research/' | relative_url }}">Ideas &amp; Research</a></div>
+    <p class="jh-lead">Institutions, markets, and <em>the architecture of opportunity.</em></p>
+    <a class="jh-scroll" href="#about" aria-label="Scroll to About">↓</a>
   </div>
   {% if portrait %}<picture class="jh-cover-photo"><img src="{{ portrait.path | relative_url }}" alt="Jiadi He" width="800" height="1000"></picture>{% endif %}
 </section>
