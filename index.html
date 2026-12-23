@@ -2,92 +2,66 @@
 layout: default
 slug_class: about
 ---
+<style>
+.jh-cover{min-height:calc(100svh - 82px);display:grid;grid-template-columns:minmax(0, .9fr) minmax(0, 1.1fr);gap:clamp(32px,7vw,100px);align-items:center;padding-top:48px;padding-bottom:64px;box-sizing:border-box}
+.jh-cover-photo{display:block;width:100%;max-width:470px;margin:0;justify-self:center}
+.jh-cover-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.jh-cover-copy h1{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(64px,8vw,112px);line-height:.92;letter-spacing:-.045em;margin:0 0 35px}
+.jh-lead{font-family:Newsreader,Georgia,serif;font-size:clamp(25px,3vw,38px);line-height:1.22;margin:0 0 20px;max-width:560px}
+.jh-secondary{font-size:clamp(16px,1.55vw,20px);line-height:1.6;max-width:460px;margin:0;opacity:.78}
+.jh-about{padding-top:72px;padding-bottom:76px;border-top:1px solid currentColor;scroll-margin-top:50px}
+.jh-heading{font-family:Newsreader,Georgia,serif;font-size:clamp(34px,4vw,50px);font-weight:400;letter-spacing:-.025em;line-height:1.1;margin:0 0 22px}
+.jh-about-intro{max-width:740px;font-size:19px;line-height:1.65;margin:0 0 20px}
+.jh-about-block{padding-top:56px;margin-top:48px;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent)}
+.jh-perspective-intro{max-width:750px;font-size:19px;line-height:1.6;margin:0 0 38px}
+.jh-perspectives{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.jh-kicker{font-size:13px;letter-spacing:.085em;text-transform:uppercase;line-height:1.5;font-weight:600;opacity:.7;margin:0 0 12px}
+.jh-perspectives h3{font-family:Newsreader,Georgia,serif;font-size:27px;line-height:1.15;font-weight:400;margin:0 0 14px}
+.jh-perspectives article{border-top:1px solid color-mix(in srgb,currentColor 24%,transparent);padding-top:22px}
+.jh-perspectives article p:last-child{font-size:16px;line-height:1.65;margin:0}
+.jh-roles{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px}
+.jh-roles li{font-size:17px;line-height:1.5;padding:16px 0;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent)}
+@media(max-width:760px){.jh-cover{min-height:calc(100svh - 70px);grid-template-columns:1fr;gap:24px;padding-top:28px;padding-bottom:36px;align-content:center}.jh-cover-photo{max-width:245px;justify-self:start}.jh-cover-copy h1{font-size:58px;margin-bottom:20px}.jh-lead{font-size:26px;margin-bottom:12px}.jh-secondary{font-size:16px}.jh-about{padding-top:48px;padding-bottom:48px}.jh-perspectives,.jh-roles{grid-template-columns:1fr;gap:0}.jh-perspectives article{margin-bottom:24px}.jh-about-block{padding-top:36px;margin-top:36px}}
+</style>
 {% assign portrait = site.static_files | where_exp: "f", "f.path contains '/assets/img/portrait.'" | first %}
-{% assign portrait_face = site.static_files | where_exp: "f", "f.path contains '/assets/img/portrait-face.'" | first %}
-<section class="wrap about-hero{% if portrait %} has-photo{% endif %}">
+<section class="wrap jh-cover" aria-labelledby="cover-name">
   {% if portrait %}
-  <picture class="portrait">
-    {% if portrait_face %}<source media="(max-width: 680px)" srcset="{{ portrait_face.path | relative_url }}">{% endif %}
-    <img src="{{ portrait.path | relative_url }}" alt="Jiadi He" width="800" height="1000">
-  </picture>
+  <picture class="jh-cover-photo"><img src="{{ portrait.path | relative_url }}" alt="Jiadi He" width="800" height="1000"></picture>
   {% endif %}
-  <div class="about-text">
-    <p class="opening">My work sits across <mark class="hl">education, policy, business, and public institutions</mark>, shaped by both academic training and <span class="nowrap">hands-on</span> institution building.</p>
-
-    <div class="about-facts">
-      <div class="fact">
-        <h2 class="fact-label">Education</h2>
-        <p>I studied Government, Statistics, and Women’s and Gender Studies at <strong>Georgetown University</strong> before completing my <mark class="hl">M.Ed. in Education Policy and Analysis</mark> at the <strong>Harvard Graduate School of Education</strong>, with additional study at <strong>Harvard Kennedy School</strong> and <strong>MIT</strong>.</p>
-        <p class="contact-line" id="contact"><span class="fact-label">Contact</span> <a href="mailto:{{ site.email }}">{{ site.email }}</a>{% if site.linkedin %}<span class="sep" aria-hidden="true">·</span><a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>{% endif %}</p>
-      </div>
-      <div class="fact">
-        <h2 class="fact-label">Approach</h2>
-        <p>Across research, institution building, entrepreneurship, and public engagement, education has remained a consistent thread, from policy and organizational work to learning, technology, and opportunity.</p>
-        <p>I am drawn to work that <mark class="hl">connects research with practice</mark> and leads to something tangible, from a policy idea to a program, partnership, or new initiative.</p>
-      </div>
-    </div>
+  <div class="jh-cover-copy">
+    <h1 id="cover-name">Jiadi He</h1>
+    <p class="jh-lead">My focus is on the intersection of education, policy, and business,</p>
+    <p class="jh-secondary">with an emphasis on institutional connections, industry perspectives, and opportunities across sectors.</p>
   </div>
 </section>
-
-<section class="wrap tl-section" aria-labelledby="tl-h">
-  <header class="tl-head">
-    <h2 id="tl-h" class="fact-label">Timeline <span class="tl-order">Newest first</span></h2>
-  </header>
-  <div class="tl-cols" aria-hidden="true"><span><i class="mk mk-role"></i>Education &amp; Roles</span><span class="tl-col-b"><i class="mk mk-paper"></i>Papers &amp; Projects</span></div>
-
-  {%- comment -%}
-    _data/timeline.yml: one entry per year, newest first, with separate
-    education/roles and papers lanes. Dated In the World photos join the papers lane.
-  {%- endcomment -%}
-  <ol class="timeline">
-    {% for g in site.data.timeline %}
-    {% assign label = g.year | default: g.label %}
-    <li class="tl-group{% if g.label %} is-label{% endif %}">
-      <span class="tl-year">{{ label }}</span>
-
-      <div class="tl-lane tl-lane-a{% unless g.education or g.roles %} is-empty{% endunless %}">
-        {% if g.education or g.roles %}
-        <h3 class="tl-lane-label">Education &amp; Roles</h3>
-        <ul>
-          {% for e in g.education %}
-          <li class="tl-item tl-milestone">
-            <span class="tl-inst">{{ e.school }}</span>
-            {% if e.detail %}<span class="tl-detail">{{ e.detail }}</span>{% endif %}
-          </li>
-          {% endfor %}
-          {% for r in g.roles %}
-          <li class="tl-item tl-role">
-            <i class="mk mk-role" aria-hidden="true"></i>
-            <span class="tl-text"><span class="tl-title">{{ r.role }}</span>{% if r.org %}<span class="tl-org">{{ r.org }}</span>{% endif %}</span>
-          </li>
-          {% endfor %}
-        </ul>
-        {% endif %}
-      </div>
-
-      {% capture projects %}{% if g.year %}{% include timeline-projects.html year=g.year %}{% endif %}{% endcapture %}
-      {% assign projects = projects | strip %}
-      {% assign has_b = false %}{% if g.papers or projects != "" %}{% assign has_b = true %}{% endif %}
-      <div class="tl-lane tl-lane-b{% unless has_b %} is-empty{% endunless %}">
-        {% if g.papers or projects != "" %}
-        <h3 class="tl-lane-label">Papers &amp; Projects</h3>
-        <ul>
-          {% for slug in g.papers %}
-          {% assign p = site.research | where: "slug", slug | first %}
-          {% if p %}
-          <li class="tl-item tl-paper">
-            <a href="{{ p.url | relative_url }}">
-              <i class="mk {% if p.external %}mk-project{% else %}mk-paper{% endif %}" aria-hidden="true"></i>
-              <span class="tl-text"><span class="tl-title">{{ p.title }}</span>{% if p.credit %}<span class="tl-org">{{ p.credit }}</span>{% endif %}</span>
-            </a>
-          </li>
-          {% endif %}
-          {% endfor %}
-          {{ projects }}
-        </ul>
-        {% endif %}
-      </div>
-    </li>
-    {% endfor %}
-  </ol>
+<section class="wrap jh-about" id="about" aria-labelledby="about-heading">
+  <h2 class="jh-heading" id="about-heading">About</h2>
+  <div class="fact">
+    <h3 class="fact-label">Education</h3>
+    <p class="jh-about-intro">I studied Government, Statistics, and Women’s and Gender Studies at <strong>Georgetown University</strong> before completing my <mark class="hl">M.Ed. in Education Policy and Analysis</mark> at the <strong>Harvard Graduate School of Education</strong>, with additional study at <strong>Harvard Kennedy School</strong>.</p>
+    <p class="contact-line" id="contact"><span class="fact-label">Contact</span> <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  </div>
+  <section class="jh-about-block" aria-labelledby="perspective-heading">
+    <h2 class="jh-heading" id="perspective-heading">A wider perspective.</h2>
+    <p class="jh-perspective-intro">An academic foundation, a first industry explored in depth, and an ambition to engage with a broader world of enterprise and institutions.</p>
+    <div class="jh-perspectives">
+      <article><p class="jh-kicker">WHERE I BEGAN</p><h3>Research &amp; Education</h3><p>My academic foundation in government and education policy developed into sustained work across public-interest institutions, industry research, and entrepreneurial ventures.</p></article>
+      <article><p class="jh-kicker">WHERE I AM</p><h3>Across the Ecosystem</h3><p>My work in education has taken me across policy, higher education, research, technology, and commercial practice, deepening my understanding of how institutions, resources, and markets interact.</p></article>
+      <article><p class="jh-kicker">WHERE I AM GOING</p><h3>Beyond a Single Sector</h3><p>I intend to bring this perspective into broader industries and institutions, with particular interests in enterprise, capital, and strategic partnerships.</p></article>
+    </div>
+  </section>
+  <section class="jh-about-block" aria-labelledby="roles-heading">
+    <h2 id="roles-heading" class="jh-heading">Selected Roles</h2>
+    <p class="jh-kicker">INSTITUTIONS · RESEARCH · ENTERPRISE</p>
+    <ul class="jh-roles">
+      <li>Executive Director, National Center for Sustainable Development</li>
+      <li>Co-Founder, Tunneling Technologies</li>
+      <li>Research Collaborator, Georgetown University</li>
+      <li>Committee Member, Harvard Politics and Economics Association</li>
+      <li>Harvard College Admissions Interviewer</li>
+      <li>Georgetown University Admissions Interviewer</li>
+      <li>Admissions Ambassador, Harvard Graduate School of Education</li>
+      <li>Public Speaker</li>
+    </ul>
+  </section>
 </section>
