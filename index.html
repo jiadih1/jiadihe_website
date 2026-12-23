@@ -4,7 +4,7 @@ slug_class: about
 ---
 <style>
 .jh-cover{min-height:calc(100svh - 82px);display:grid;grid-template-columns:minmax(0, .9fr) minmax(0, 1.1fr);gap:clamp(32px,7vw,100px);align-items:center;padding-top:48px;padding-bottom:64px;box-sizing:border-box}
-.jh-cover-photo{display:block;width:100%;max-width:470px;margin:0;justify-self:center}
+.jh-cover-photo{display:block;width:100%;max-width:320px;margin:0;justify-self:center}
 .jh-cover-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
 .jh-cover-copy h1{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(64px,8vw,112px);line-height:.92;letter-spacing:-.045em;margin:0 0 35px}
 .jh-lead{font-family:Newsreader,Georgia,serif;font-size:clamp(25px,3vw,38px);line-height:1.22;margin:0 0 20px;max-width:560px}
@@ -21,7 +21,7 @@ slug_class: about
 .jh-perspectives article p:last-child{font-size:16px;line-height:1.65;margin:0}
 .jh-roles{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px}
 .jh-roles li{font-size:17px;line-height:1.5;padding:16px 0;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent)}
-@media(max-width:760px){.jh-cover{min-height:calc(100svh - 70px);grid-template-columns:1fr;gap:24px;padding-top:28px;padding-bottom:36px;align-content:center}.jh-cover-photo{max-width:245px;justify-self:start}.jh-cover-copy h1{font-size:58px;margin-bottom:20px}.jh-lead{font-size:26px;margin-bottom:12px}.jh-secondary{font-size:16px}.jh-about{padding-top:48px;padding-bottom:48px}.jh-perspectives,.jh-roles{grid-template-columns:1fr;gap:0}.jh-perspectives article{margin-bottom:24px}.jh-about-block{padding-top:36px;margin-top:36px}}
+@media(max-width:760px){.jh-cover{min-height:calc(100svh - 70px);grid-template-columns:1fr;gap:24px;padding-top:28px;padding-bottom:36px;align-content:center}.jh-cover-photo{max-width:180px;justify-self:start}.jh-cover-copy h1{font-size:58px;margin-bottom:20px}.jh-lead{font-size:26px;margin-bottom:12px}.jh-secondary{font-size:16px}.jh-about{padding-top:48px;padding-bottom:48px}.jh-perspectives,.jh-roles{grid-template-columns:1fr;gap:0}.jh-perspectives article{margin-bottom:24px}.jh-about-block{padding-top:36px;margin-top:36px}}
 </style>
 {% assign portrait = site.static_files | where_exp: "f", "f.path contains '/assets/img/portrait.'" | first %}
 <section class="wrap jh-cover" aria-labelledby="cover-name">
